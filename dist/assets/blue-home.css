@@ -2062,3 +2062,216 @@ body:has(.kv-home) .kv-m-footer {
     padding-right: 38px !important;
   }
 }
+
+/* ==================================================
+   SEO Landing Pages, Branch Cards & Sticky Mobile Bar
+   ================================================== */
+.kv-seo-wrap {
+  font-family: "Nunito", "Inter", sans-serif;
+  color: #2b2340;
+  background: #ffffff;
+}
+
+.kv-seo-hero {
+  background: var(--kv-hero-bg);
+  padding: 2.6rem 1.5rem 2.8rem;
+  border-bottom: 1.5px solid var(--kv-card-border);
+}
+
+.kv-seo-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+.kv-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #64748b;
+  margin-bottom: 0.9rem;
+}
+
+.kv-breadcrumbs a {
+  color: var(--kv-accent);
+  text-decoration: none;
+}
+
+.kv-breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.kv-seo-hero h1 {
+  font-family: "Fredoka", "Poppins", sans-serif;
+  font-size: clamp(1.9rem, 3.6vw, 2.85rem);
+  font-weight: 700;
+  color: var(--kv-navy);
+  margin: 0 0 0.85rem;
+  line-height: 1.15;
+}
+
+.kv-seo-lead {
+  font-size: 1.04rem;
+  line-height: 1.65;
+  color: #3f3656;
+  max-width: 780px;
+  margin: 0 0 1.4rem;
+  font-weight: 600;
+}
+
+.kv-seo-section {
+  padding: 2.6rem 1.5rem;
+}
+
+.kv-seo-section.alt {
+  background: var(--kv-accent-soft);
+}
+
+.kv-seo-section h2 {
+  font-family: "Fredoka", "Poppins", sans-serif;
+  font-size: clamp(1.45rem, 2.5vw, 1.95rem);
+  color: var(--kv-navy);
+  margin: 0 0 0.9rem;
+}
+
+.kv-seo-section h3 {
+  font-family: "Fredoka", sans-serif;
+  font-size: 1.15rem;
+  color: var(--kv-navy);
+  margin: 0 0 0.45rem;
+}
+
+.kv-seo-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.kv-seo-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.kv-seo-card {
+  background: #ffffff;
+  border: 1.5px solid var(--kv-card-border);
+  border-radius: 18px;
+  padding: 1.4rem;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.kv-seo-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  margin-bottom: 0.9rem;
+  object-fit: cover;
+}
+
+.kv-draft-banner {
+  background: #fef3c7;
+  border: 1.5px solid #f59e0b;
+  color: #78350f;
+  border-radius: 12px;
+  padding: 0.95rem 1.2rem;
+  margin: 1rem 0 1.4rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+}
+
+.kv-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1rem;
+}
+
+.kv-seo-list {
+  padding-left: 1.25rem;
+  line-height: 1.7;
+  color: #334155;
+}
+
+.kv-seo-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--kv-card-border);
+}
+
+.kv-seo-table th,
+.kv-seo-table td {
+  padding: 0.78rem 1rem;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+  font-size: 0.92rem;
+}
+
+.kv-seo-table th {
+  background: var(--kv-accent-soft);
+  color: var(--kv-navy);
+  font-family: "Fredoka", sans-serif;
+}
+
+/* Mobile Sticky Action Bar */
+.kv-mobile-sticky-bar {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .kv-seo-grid-2,
+  .kv-seo-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: 66px;
+  }
+
+  .kv-whatsapp-btn {
+    bottom: 76px !important;
+    right: 14px !important;
+    padding: 0.58rem 1rem !important;
+    font-size: 0.85rem !important;
+  }
+
+  .kv-mobile-sticky-bar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 58px;
+    background: #ffffff;
+    border-top: 2px solid var(--kv-accent-border);
+    box-shadow: 0 -4px 18px rgba(15, 23, 42, 0.12);
+    z-index: 180;
+  }
+
+  .kv-mobile-sticky-bar a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    font-family: "Fredoka", sans-serif;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--kv-navy);
+    text-decoration: none;
+    border-right: 1px solid #e2e8f0;
+  }
+
+  .kv-mobile-sticky-bar a:last-child {
+    border-right: none;
+    background: var(--kv-accent);
+    color: #ffffff;
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "kvbs-school-website",
+  "private": true,
+  "scripts": {
+    "seo:check": "python scripts/seo_check.py"
+  }
+}
