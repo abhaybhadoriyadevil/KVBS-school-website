@@ -16,6 +16,11 @@ ORG_LD = {
     "logo": f"{BASE}/images/logo.png",
     "email": "kidsvalleybaglessschool@gmail.com",
     "telephone": ["+919009477166", "+919340030323"],
+    "sameAs": [
+        "https://www.facebook.com/KVBSCHOOL555/",
+        "https://www.instagram.com/kidsvalleybaglessschool/",
+        "https://www.youtube.com/@kidsvalleybaglessschoolsch5999",
+    ],
 }
 
 WEBSITE_LD = {
@@ -80,9 +85,9 @@ NAV_HTML = """
       <a href="mailto:kidsvalleybaglessschool@gmail.com">kidsvalleybaglessschool@gmail.com</a>
     </div>
     <div class="kv-topbar-right">
-      <a href="/locations/gwalior/">Gwalior</a>
-      <a href="/locations/banmore/">Banmore</a>
-      <a href="/admissions">Admissions</a>
+      <a href="https://www.facebook.com/KVBSCHOOL555/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook</a>
+      <a href="https://www.instagram.com/kidsvalleybaglessschool/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+      <a href="https://www.youtube.com/@kidsvalleybaglessschoolsch5999" target="_blank" rel="noopener noreferrer" aria-label="YouTube">YouTube</a>
     </div>
   </div>
 </div>
